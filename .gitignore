@@ -1,0 +1,12 @@
+# Secretos - NUNCA subir a GitHub
+.streamlit/secrets.toml
+
+# Archivos generados
+Dashboard_Proyectos_EXCEL.xlsx
+powerbi_datos/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
